@@ -1,0 +1,12 @@
+/* Lightweight local icon glyphs (no external CDN required) */
+.bi { display: inline-block; font-style: normal; line-height: 1; font-size: 15px; }
+.bi::before { content: '•'; }
+.bi-grid-1x2::before{content:'▦'} .bi-book::before{content:'▤'}
+.bi-person-badge::before{content:'♙'} .bi-building::before{content:'▥'}
+.bi-people::before{content:'♟'} .bi-arrow-left-right::before{content:'⇄'}
+.bi-bookmark::before{content:'⚑'} .bi-cash-coin::before{content:'¤'}
+.bi-diagram-3::before{content:'⛶'} .bi-code-slash::before{content:'⌘'}
+.bi-lightning::before{content:'⚡'} .bi-shield-lock::before{content:'⛨'}
+.bi-hdd-stack::before{content:'▣'} .bi-list-check::before{content:'☑'}
+.bi-diagram-2::before{content:'⚯'} .bi-person-circle::before{content:'◉'}
+.bi-database::before{content:'⛁'}
